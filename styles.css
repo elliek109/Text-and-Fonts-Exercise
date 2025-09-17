@@ -1,0 +1,37 @@
+body {
+    font-family: "Orbitron", sans-serif;
+    color: rgba(255,255,255, 0.6);
+    background-image: url("starTrek.jpg");
+}
+span {
+    font-weight: bold
+}
+h1 {
+    font-size: 50px;
+    word-spacing: 10px;
+    position: relative;
+    left: 550px;
+    text-transform: uppercase;
+    text-decoration: underline;
+}
+#series-movies {
+    font-size: 20px
+}
+h2 {
+    font-size: 1.5em
+}
+li {
+   line-height: 2;
+   font-size: 1rem
+}
+#characters {
+    font-size: 18px
+}
+h4 {
+    font-family: "Press Start 2P", sans-serif;
+    word-spacing: 15px;
+}
+h4, h3, h2 {
+    position: relative;
+    left: 625px
+}
